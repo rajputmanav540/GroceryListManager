@@ -1,4 +1,4 @@
-# 🛒 ShopInventoryManager
+# 🛒 GroceryListManager
 
 A mini React Native app to manage shop inventory using CRUD operations. It allows adding, viewing, editing, and deleting grocery items like pulses, sugar, rice, etc. Built using React Native for Android devices.
 
